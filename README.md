@@ -30,7 +30,8 @@
 Запустите в терминале от **обычного пользователя** (не через `sudo` — скрипт сам запросит пароль, когда потребуется):
 
 ```bash
-bash <(curl -fsSL https://githubusercontent.com)
+curl -fsSL https://githubusercontent.com | bash
+
 
 ```
 
